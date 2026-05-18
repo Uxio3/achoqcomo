@@ -1,0 +1,41 @@
+{
+    "service_enabled": true,
+    "navbar_brand": "Acho Q Como",
+    "hero_title": "Acho, qué hambre... ¡Acho Q Como lo soluciona!",
+    "hero_subtitle": "De tu restaurante a tu puerta, sin moverte del sofá.",
+    "footer_about_title": "Sobre Nosotros",
+    "footer_about_text": "Acho Q Como: pide, disfruta y repite. La comida que te encanta, llevada a tu puerta sin complicaciones.",
+    "footer_contact_title": "Contacto",
+    "footer_contact_address": "C. Santomera, 22, 30850 Totana, Murcia, Spain",
+    "footer_contact_phone": "+34 744486049",
+    "footer_contact_email": "achoqcomo@gmail.com",
+    "footer_rights_text": "© 2026 Acho Q Como. Todos los derechos reservados.",
+    "footer_links": [
+        {
+            "label": "Inicio",
+            "url": "\/index.php",
+            "icon": "bi-house"
+        },
+        {
+            "label": "Nosotros",
+            "url": "\/nosotros.php",
+            "icon": "bi-info-circle"
+        },
+        {
+            "label": "Contacto",
+            "url": "\/contacto.php",
+            "icon": "bi-envelope"
+        },
+        {
+            "label": "Políticas",
+            "url": "\/politicas.php",
+            "icon": "bi-shield-lock"
+        }
+    ],
+    "footer_social": {
+        "facebook": "https:\/\/www.facebook.com\/pedro.martinezrubio.5",
+        "twitter": "https:\/\/x.com\/alo_oficial",
+        "instagram": "https:\/\/www.instagram.com\/villa7_\/",
+        "linkedin": "https:\/\/www.linkedin.com\/in\/fernando-mart%C3%ADnez-molina-95605b314\/"
+    }
+}

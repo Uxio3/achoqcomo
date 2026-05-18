@@ -1,0 +1,16 @@
+/* Evita que los textos de los pasos se monten en anchos intermedios */
+#pedido-estado-progreso .progress-bar {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.78rem;
+}
+
+/* En pantallas menores de 1150px ponemos Hora Estimada debajo */
+@media (max-width: 1149.98px) {
+    #resumen .col-md-6 {
+        width: 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}

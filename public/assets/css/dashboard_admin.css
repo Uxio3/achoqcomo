@@ -1,0 +1,190 @@
+/* Afecta: contenedor principal del dashboard admin */
+.admin-main {
+    min-height: 100vh;
+}
+
+/* Afecta: secciones largas con tablas y paginación (liquidaciones, usuarios) */
+.admin-section-tall {
+    min-height: 620px;
+}
+
+/* Afecta: filtros de tabla en resumen/usuarios/liquidaciones/pedidos-conflicto */
+.admin-w-140 { width: 140px; }
+.admin-w-150 { width: 150px; }
+.admin-w-170 { width: 170px; }
+.admin-w-180 { width: 180px; }
+.admin-w-220 { width: 220px; }
+
+/* Afecta: tabla Control de pedidos (columna y select de repartidor) */
+.admin-col-restaurante {
+    width: 180px;
+    max-width: 180px;
+}
+.admin-restaurante-truncate {
+    max-width: 160px;
+}
+.admin-col-repartidor {
+    min-width: 250px;
+}
+.admin-repartidor-select {
+    min-width: 160px;
+    max-width: 180px;
+}
+.admin-col-cambiar-estado {
+    min-width: 265px;
+}
+
+/* Afecta: acciones de pedidos en conflicto */
+.admin-btn-w-150 {
+    width: 150px;
+}
+
+/* Afecta: z-index del toast global de acciones admin */
+.admin-toast-container {
+    z-index: 1080;
+}
+
+/* Afecta: layout del sidebar admin (contenedor y badges de conflicto) */
+.admin-sidebar {
+    width: 260px;
+    height: 100vh;
+    overflow-y: auto;
+}
+.admin-badge-conflictos {
+    font-size: 0.7rem;
+}
+.admin-badge-nuevo {
+    font-size: 0.65rem;
+}
+
+/* Afecta: botón "Editar" generado por JS en Ajustes */
+.admin-btn-fit {
+    width: fit-content;
+}
+
+/* Afecta: bloque visual de Ajustes del sitio */
+.js-admin-section#ajustes > h4 {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: linear-gradient(90deg, #e7f1ff 0%, #f5faff 100%);
+    border: 1px solid #dbe7ff;
+    border-radius: 10px;
+    padding: 0.45rem 0.8rem;
+}
+
+#form-ajustes-sitio {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+#form-ajustes-sitio .card-body {
+    background-color: #fcfdff;
+}
+
+.ajuste-bloque {
+    border: 1px solid #dfe7f7;
+    border-radius: 12px;
+    padding: 16px;
+    background: #ffffff;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+}
+.ajuste-titulo {
+    font-weight: 700;
+    color: #0d6efd;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #d7e3ff;
+}
+.ajuste-item .form-label {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.45rem;
+}
+.ajuste-item {
+    border: 2px solid #dbe4ff;
+    border-radius: 10px;
+    padding: 12px;
+    background: #f8fbff;
+    box-shadow: 0 2px 6px rgba(13, 110, 253, 0.08);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.ajuste-item:hover {
+    border-color: #bfd1ff;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.12);
+    transform: translateY(-1px);
+}
+.ajuste-item:nth-child(even) {
+    border-color: #d1fae5;
+    background: #f7fffb;
+    box-shadow: 0 2px 6px rgba(22, 163, 74, 0.08);
+}
+.ajuste-item .form-control,
+.ajuste-item .form-select {
+    border-color: #cfd9ee;
+}
+.ajuste-item .form-control:focus,
+.ajuste-item .form-select:focus {
+    border-color: #8db3ff;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.12);
+}
+.ajuste-item input[type="file"]::file-selector-button {
+    background-color: #0d6efd;
+    color: #fff;
+    border: 1px solid #0d6efd;
+    border-radius: 6px;
+    padding: 0.35rem 0.75rem;
+    margin-right: 0.75rem;
+    cursor: pointer;
+}
+#form-ajustes-sitio .card-footer {
+    border-top: 1px solid #e3e8f5;
+    background: #f8faff;
+    padding: 0.95rem 1rem;
+}
+#form-ajustes-sitio .card-footer .btn {
+    min-width: 220px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* Responsive admin: evita desbordes horizontales en pantallas pequeñas */
+@media (max-width: 991.98px) {
+    .admin-main {
+        overflow-x: hidden;
+    }
+
+    .admin-main .card {
+        max-width: 100%;
+    }
+
+    /* Los anchos fijos del desktop pasan a ancho completo en móvil */
+    .admin-w-140,
+    .admin-w-150,
+    .admin-w-170,
+    .admin-w-180,
+    .admin-w-220,
+    .admin-repartidor-select,
+    .admin-btn-w-150 {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .admin-col-restaurante,
+    .admin-col-repartidor,
+    .admin-col-cambiar-estado {
+        width: auto;
+        max-width: none;
+        min-width: 0;
+    }
+
+    /* Formularios dentro de celdas: permitimos salto de línea */
+    .admin-main td form.d-flex {
+        flex-wrap: wrap;
+    }
+
+    .admin-main td form.d-flex .btn {
+        width: 100%;
+    }
+}
